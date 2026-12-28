@@ -1,0 +1,50 @@
+QOLOT OS - SOFTWARE LICENSE
+
+Copyright (c) 2026 Kompjuterski Centar Legion - Jovan Cabrilo CEO
+ALL RIGHTS RESERVED.
+
+1. OWNERSHIP
+
+   Qolot OS, including without limitation its kernel, drivers, file system
+   (QolotFS), graphical environment, themes and wallpapers, shell, bundled
+   programs, libraries, build and test tools, documentation, and all source
+   code and binary forms of the foregoing (together, the "Software"), is the
+   property of Kompjuterski Centar Legion - Jovan Cabrilo CEO (the "Owner").
+   All rights, title and interest in and to the Software are reserved by the
+   Owner.
+
+2. NO LICENSE GRANTED
+
+   No license or permission of any kind is granted, whether express, implied,
+   by estoppel or otherwise, to use, copy, reproduce, modify, adapt, merge,
+   translate, publish, distribute, sublicense, sell, rent, lend, host, or
+   create derivative works of the Software, or to decompile, disassemble or
+   otherwise reverse engineer it, in whole or in part, except with the prior
+   written permission of the Owner. Any such permission is valid only to the
+   extent and for the purpose stated in that written permission.
+
+3. THIRD-PARTY COMPONENTS
+
+   The Software is not the only thing contained in the distributed images.
+   Some files that accompany the Software (for example the GRUB boot loader
+   and its files, a font from which the built-in bitmap font was generated,
+   and the list of root certificates) are owned by third parties and are
+   licensed under their own terms. They are listed in the file
+   THIRD_PARTY.txt. This license does not apply to them, and nothing in this
+   license limits the rights that their licenses give to you.
+
+4. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE SOFTWARE IS
+   EXPERIMENTAL; IT CAN ERASE OR CORRUPT DATA (FOR EXAMPLE THE COMMAND
+   "format" ERASES A DISK). IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
+   OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+   THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+5. PERMISSION REQUESTS
+
+   To request permission for any use not granted above, contact
+   Kompjuterski Centar Legion - Jovan Cabrilo CEO.
