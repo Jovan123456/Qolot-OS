@@ -7,12 +7,12 @@ Created by **Jovan Cabrilo** — Kompjuterski Centar Legion.
 ## Screenshots
 
 <p align="center">
-<img src="screenshots/Qolot%20OS%20-%20Sign%20in.png" width="420"/>
-<img src="screenshots/Qolot%20OS%20-%20Desktop.png" width="420"/>
-<img src="screenshots/Qolot%20OS%20-%20Task%20Manager%20(16%20GB%20RAM).png" width="420"/>
-<img src="screenshots/Qolot%20OS%20-%20Appearance%20(18%20themes).png" width="420"/>
-<img src="screenshots/Qolot%20OS%20-%20Legionnaire%20AI.png" width="420"/>
-<img src="screenshots/Qolot%20OS%20-%20Paint.png" width="420"/>
+<img src="Qolot%20OS%20-%20Sign%20in.png" width="420"/>
+<img src="Qolot%20OS%20-%20Desktop.png" width="420"/>
+<img src="Qolot%20OS%20-%20Task%20Manager%20(16%20GB%20RAM).png" width="420"/>
+<img src="Qolot%20OS%20-%20Appearance%20(18%20themes).png" width="420"/>
+<img src="Qolot%20OS%20-%20Legionnaire%20AI.png" width="420"/>
+<img src="Qolot%20OS%20-%20Paint.png" width="420"/>
 </p>
 
 ## Features
