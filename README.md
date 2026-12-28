@@ -1,3 +1,10 @@
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Assembly](https://img.shields.io/badge/x86__64%20Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Make](https://img.shields.io/badge/Make-427819?style=for-the-badge&logo=gnu&logoColor=white)
+![GRUB](https://img.shields.io/badge/GRUB-F00000?style=for-the-badge&logo=gnu&logoColor=white)
+![Tested with QEMU](https://img.shields.io/badge/Tested%20with-QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white)
+
 # Qolot OS
 
 **Qolot OS** is an independent 64-bit operating system built from scratch — its own kernel (**Vexillum**), its own filesystem, its own network stack, with no Linux, Windows or any other OS underneath.
