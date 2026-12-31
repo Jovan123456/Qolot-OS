@@ -13,12 +13,13 @@ Created by **Jovan Cabrilo** — Kompjuterski Centar Legion.
 
 ## Screenshots
 
-<p align="center">
-<img src="Qolot%20OS%20-%20Sign%20in.png" width="420"/>
-<img src="Qolot%20OS%20-%20Desktop.png" width="420"/>
-<img src="Qolot%20OS%20-%20Legionnaire%20AI.png" width="420"/>
-<img src="Qolot%20OS%20-%20Paint.png" width="420"/>
-</p>
+<img width="1920" height="1080" alt="Qolot OS Demo - Sign in" src="https://github.com/user-attachments/assets/408b2940-ba70-4c7a-bc91-73d4c40fa54a" />
+<img width="1920" height="1080" alt="Qolot OS Demo - Look Ocean" src="https://github.com/user-attachments/assets/5f6c9126-3f5c-4d93-9b41-ee102913e9a7" />
+<img width="1920" height="1080" alt="Qolot OS Demo - Look Night City" src="https://github.com/user-attachments/assets/86dd464a-e38b-4c25-bce7-1abe6f774a44" />
+<img width="1920" height="1080" alt="Qolot OS Demo - Look Crimson" src="https://github.com/user-attachments/assets/b5ac31df-6c8e-4740-b759-f129d7e244cb" />
+<img width="1920" height="1080" alt="Qolot OS Demo - Legionnaire AI" src="https://github.com/user-attachments/assets/24ecb2bd-8720-429b-a512-c072c07eec27" />
+<img width="1920" height="1080" alt="Qolot OS Demo - Desktop" src="https://github.com/user-attachments/assets/e932a33c-7067-449d-99fc-86d68fb285fd" />
+
 
 ## Features
 
