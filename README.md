@@ -61,5 +61,5 @@ This public build is the **Demo edition**:
 
 ## License
 
-Copyright (c) 2026 Kompjuterski Centar Legion — Jovan Cabrilo, CEO. All rights reserved.
+Copyright (c) 2026 Kompjuterski Centar Legion — Jovan Cabrilo, All rights reserved.
 See `LICENSE.txt` and `THIRD_PARTY.txt` included with each release for details.
